@@ -1,17 +1,7 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Home</title>
-</head>
-<body>
-    <ul>
-{% for skill in skills %}
-    <li>{{ skill }}</li>
-{% endfor %}
-</ul>
+{% extends 'base.html' %}
 
+{% block title %}Home{% endblock %}
 
-
-
-</body>
-</html>
+{% block content %}
+<h1>Welcome {{ name }}</h1>
+{% endblock %}
