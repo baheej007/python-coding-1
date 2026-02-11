@@ -1,7 +1,6 @@
-{% extends 'base.html' %}
+<ul>
+{% for person in people %}
+    <li>{{ person.name }} - {{ person.age }}</li>
+{% endfor %}
+</ul>
 
-{% block title %}Home{% endblock %}
-
-{% block content %}
-<h1>Welcome {{ name }}</h1>
-{% endblock %}
